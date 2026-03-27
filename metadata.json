@@ -1,0 +1,5 @@
+{
+  "name": "GitHub PR Tree",
+  "description": "An app that reads a GitHub repository and generates a tree with the number of PRs per developer.",
+  "requestFramePermissions": []
+}
